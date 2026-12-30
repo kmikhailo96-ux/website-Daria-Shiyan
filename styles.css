@@ -355,3 +355,8 @@ a.service:hover{transform:translateY(-4px)}
   .btn--sm,.burger{padding:8px 11px;font-size:14px}
 }
 @media (max-width:374px){.top .btn--sm{display:none}}
+/* Longer hero headline: keep the buttons on the first screen of a laptop. */
+@media (min-width:761px){
+  .hero{padding-top:clamp(28px,4vh,64px)}
+  .hero h1{font-size:clamp(56px,min(7.6vw,13.5vh),128px)}
+}
