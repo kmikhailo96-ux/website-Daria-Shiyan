@@ -63,3 +63,18 @@ if (BOOKING_URL) {
 }
 
 document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
+
+const feature = document.querySelector(".cover-feature");
+if (feature) {
+  const slides = Array.from(feature.querySelectorAll(".feature-slide"));
+  const controls = feature.querySelector(".feature-tools");
+  let current = 0;
+  controls.hidden = false;
+  controls.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-direction]");
+    if (!button) return;
+    slides[current].hidden = true;
+    current = (current + Number(button.dataset.direction) + slides.length) % slides.length;
+    slides[current].hidden = false;
+  });
+}
