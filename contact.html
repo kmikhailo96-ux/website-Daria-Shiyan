@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Contact | Daria Shiian Studio</title>
-<meta name="description" content="Tell Daria Shiian Studio about your project.">
+<title>Contact | Daria Shiian Design Studio</title>
+<meta name="description" content="We’d love to hear what you’re building, why it matters to you, and where you want to take it next.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -13,33 +13,34 @@
   <a class="brand" href="index.html">Daria Shiian <em>studio</em></a>
   <nav class="nav" aria-label="Main"><a href="work.html">Work</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="about.html">About</a><a href="blog.html">Blog</a></nav>
   <div class="top__actions">
-    <a class="btn btn--solid btn--sm" href="contact.html">Let’s talk<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+    <a class="btn btn--solid btn--sm" href="contact.html">Start a project<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
   </div>
 </header>
 <div class="menu" id="menu" hidden>
   <nav aria-label="Mobile"><a href="work.html">Work</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="about.html">About</a><a href="blog.html">Blog</a></nav>
-  <a class="btn btn--solid" href="contact.html">Contact us<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
+  <a class="btn btn--solid" href="contact.html">Start a project<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a>
 </div>
 
 <main id="main">
 
 <section class="wrap contact">
   <div>
-    <h1>Start the <em class="hl">conversation<svg class="doodle doodle--under" viewBox="0 0 320 28" preserveAspectRatio="none" aria-hidden="true"><path d="M4 18C62 6 132 4 210 9c34 2 70 6 104 3M38 25c56-9 138-10 208-4"/></svg></em></h1>
-    <p class="lead">Tell us about your product, stage and timing. We follow up with a proposal that sets out scope, timeline and investment.</p>
+    <h1 class="h1--long">Tell us what you’re making.</h1>
+    <p class="lead">We’d love to hear what you’re building, why it matters to you, and where you want to take it next.</p>
     <p class="big contact__mail">Prefer email?<br><a href="mailto:dariashiian@gmail.com">dariashiian@gmail.com</a></p>
-    <div class="actions" data-booking-only hidden><a class="btn btn--solid" href="contact.html" data-book>Pick a time<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a></div>
+    <div class="actions" data-booking-only hidden><a class="btn btn--ghost" href="contact.html" data-book>Pick a time<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></a></div>
   </div>
   <form class="form" id="contact-form">
     <label>Name<input name="name" autocomplete="name" required></label>
     <label>Email<input name="email" type="email" autocomplete="email" required></label>
-    <label>Company or brand<input name="brand" autocomplete="organization"></label>
-    <label>What do you need?<select name="service"><option>Brand strategy</option><option>Brand identity</option><option>Packaging design</option><option>Creative direction</option><option>Web and digital</option><option>Amazon assets</option><option>Not sure yet</option></select></label>
-    <label>Tell us about your project<textarea name="details" rows="5" required></textarea></label>
-    <label>Timing (optional)<input name="timing"></label>
-    <label>Budget range (optional)<input name="budget"></label>
-    <button class="btn btn--solid btn--xl" type="submit">Send<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></button>
+    <label>Brand or company name<input name="brand" autocomplete="organization"></label>
+    <label>Website or Instagram (if available)<input name="website"></label>
+    <label>What are you building?<textarea name="details" rows="5" required></textarea></label>
+    <fieldset><legend>Services you’re interested in</legend><label class="check"><input type="checkbox" name="service" value="Brand Strategy &amp; Positioning"><span>Brand Strategy & Positioning</span></label><label class="check"><input type="checkbox" name="service" value="Creative Direction &amp; Visual Identity"><span>Creative Direction & Visual Identity</span></label><label class="check"><input type="checkbox" name="service" value="Packaging Design"><span>Packaging Design</span></label><label class="check"><input type="checkbox" name="service" value="Social Media Art Direction"><span>Social Media Art Direction</span></label><label class="check"><input type="checkbox" name="service" value="Web Design &amp; Build"><span>Web Design & Build</span></label><label class="check"><input type="checkbox" name="service" value="Product Photography Art Direction"><span>Product Photography Art Direction</span></label></fieldset>
+    <label>Estimated budget<input name="budget"></label>
+    <label>Ideal timeline<input name="timing"></label>
+    <button class="btn btn--solid btn--xl" type="submit">Send your inquiry<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg></button>
     <p class="form__note">The button opens your email app with the message ready to send.</p>
   </form>
 </section>
@@ -50,16 +51,18 @@
   <div class="wrap">
     <p class="foot__word">Daria Shiian</p>
     <div class="foot__row">
-      <p>Design studio for branding, packaging and digital design.<br>New York</p>
-      <nav aria-label="Footer"><a href="work.html">Work</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="about.html">About</a><a href="blog.html">Blog</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a></nav>
-      <nav aria-label="Social">
+      <div>
+        <p class="foot__name">Daria Shiian Design Studio</p>
+        <p>Creative direction, brand identity &amp; packaging for wellness and lifestyle brands.</p>
+        <p class="foot__line">Brands you can see and resonate with.</p>
+      </div>
+      <nav aria-label="Footer"><p class="foot__h">Navigation</p><a href="about.html">About</a><a href="work.html">Work</a><a href="services.html">Services</a><a href="process.html">Process</a><a href="index.html#faq">FAQ</a><a href="contact.html">Contact</a></nav>
+      <nav aria-label="Get in touch"><p class="foot__h">Get in touch</p>
         <a href="mailto:dariashiian@gmail.com">dariashiian@gmail.com</a>
-        <a href="https://www.behance.net/dashashiyan" target="_blank" rel="noopener">Behance</a>
-        <a href="https://www.linkedin.com/in/daria-shiian/" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://www.instagram.com/vivalaweed/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.instagram.com/shiian_design_studio/" target="_blank" rel="noopener">Instagram: @shiian_design_studio</a>
       </nav>
     </div>
-    <p class="foot__c">© 2026 Daria Shiian Studio</p>
+    <p class="foot__c">© <span data-year>2026</span> Daria Shiian Design Studio.</p>
   </div>
 </footer>
 <script src="script.js"></script>

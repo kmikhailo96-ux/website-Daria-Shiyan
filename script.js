@@ -1,5 +1,5 @@
 // Paste the studio's booking link (for example a Calendly URL) between the quotes.
-// While it is empty, every "Book a call" button opens an email to the studio.
+// While it is empty, "Start a project" buttons lead to the inquiry form.
 const BOOKING_URL = "";
 
 if (BOOKING_URL) {
@@ -44,11 +44,13 @@ if (form) {
     const body = [
       "Name: " + d.get("name"),
       "Email: " + d.get("email"),
-      "Company or brand: " + d.get("brand"),
-      "Service: " + d.get("service"),
-      "Timing: " + d.get("timing"),
-      "Budget range: " + d.get("budget"),
+      "Brand or company name: " + d.get("brand"),
+      "Website or Instagram: " + d.get("website"),
+      "Services: " + d.getAll("service").join(", "),
+      "Estimated budget: " + d.get("budget"),
+      "Ideal timeline: " + d.get("timing"),
       "",
+      "What are you building?",
       d.get("details"),
     ].join("\n");
     const subject = "Project enquiry: " + (d.get("brand") || d.get("name"));
@@ -59,3 +61,5 @@ if (form) {
 if (BOOKING_URL) {
   document.querySelectorAll("[data-booking-only]").forEach((el) => { el.hidden = false; });
 }
+
+document.querySelectorAll("[data-year]").forEach((el) => { el.textContent = new Date().getFullYear(); });
